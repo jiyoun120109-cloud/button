@@ -1,0 +1,105 @@
+@import url('n-icon.css');
+/* == heading == */
+:root{
+    --color-base-1: #ffffff;
+    --color-base-2: #e9e9e9;
+    --color-base-3: #c1c1c1;
+    --color-base-4: #888888;
+    --color-base-5: #666666;
+    --color-base-6: #595959;
+    --color-base-7: #484848;
+    --color-base-8: #292929;
+    --color-base-9: #000000;
+    --color-main-1: #d48700;
+    --color-main-2: #944813;
+    --color-main-3: #5e2808;
+    --color-accent-1: #334DCF;
+
+    --font-size-1: 14px;
+    --font-size-2: 16px;
+    --font-size-3: 18px;
+    --font-size-4: 20px;
+    --font-size-5: 24px;
+    --font-size-6: 32px;
+    --font-size-7: 40px;
+    
+    --heading-color: #494949;
+    --heading-size-1: 18px;
+    --heading-size-2: 14px;
+    --heading-size-3: 14px;  
+    --heading-weight-1: bold;
+    --heading-weight-2: normal;
+
+
+}
+/* .heading{    
+    color: #494949;
+} */
+/* .heading\:1, 
+.heading\:2,
+.heading\:3,
+.heading\:4{
+    color: #494949;
+} */
+.heading\:1{
+    font-size: var(--heading-size-1);
+    font-weight: var(--heading-weight-1);
+    color: var(--heading-color);
+    font-size: var(--heading-size-1);
+    font-weight: var(--heading-weight-1);
+    color: var(--heading-color);
+}
+.heading\:2{
+    font-size: var(--heading-size-2);
+    font-weight: var(--heading-weight-2);
+    color: var(--heading-color);
+    font-size: var(--heading-size-2);
+    font-weight: var(--heading-weight-2);
+    color: var(--heading-color);
+}
+.heading\:3{
+    font-size: var(--heading-size-3);
+    font-weight: var(--heading-weight-2);
+    color: var(--heading-color);
+}
+
+.n-icon::before{
+    font-family: "Material Symbols Outlined";
+    display: inline-flex;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+}
+
+.icon\:favorite::before{
+    content: "\e838";
+}
+
+.icon\:settings::before{
+    content: "\e8b8";
+
+}
+
+.icon-color\:main-1::before{
+    color: var(--color-main-1);
+}
+
+.icon-color\:main-2::before{
+    color: var(--color-main-2);
+}
+
+.icon-color\:main-3::before{
+    color: var(--color-main-3);
+}
+
+.icon-size\:1::before{
+    font-size: var(--icon-size-1);
+}
+
+.icon-size\:2::before{
+    font-size: var(--icon-size-2);
+}
+
+.icon-size\:3::before{
+    font-size: var(--icon-size-3);
+}
